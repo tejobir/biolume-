@@ -1469,6 +1469,189 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "tooth-gem-before-wedding-vashi",
+    title: "Getting a Tooth Gem Before a Wedding in Vashi? Check These First",
+    excerpt: "The order matters: tooth check, any repairs, whitening if you want it, then the gem. Here is who should wait and what to do if it comes loose.",
+    metaTitle: "Tooth Gem Before a Wedding in Vashi | Biolume Dental",
+    metaDescription: "Thinking of a tooth gem in Vashi before a wedding? See who should skip it, when to book and how to care for it. Book a check at Biolume, Sector 19D.",
+    isoDate: "2026-11-30",
+    dateDisplay: "November 30, 2026",
+    reviewedDisplay: "November 30, 2026",
+    heroImage: {
+      src: "/images/blog/tooth-gem-before-wedding-vashi-hero.jpg",
+      alt: "Tooth jewellery Navi Mumbai: woman in festive dress smiling, for a guide to a tooth gem before a wedding",
+      photographer: "Yan Krukau",
+      photographerUrl: "https://www.pexels.com/@yankrukov"
+    },
+    content: [
+      {
+        type: "p",
+        text: "Get the tooth checked first, then the gem: that is the short answer if you want a tooth gem before a wedding in Vashi. At Biolume Dental Care in Sector 19D, the gem itself is the quick part. What deserves your planning is everything that should happen before it."
+      },
+      {
+        type: "p",
+        text: "A gem sits on the front of a tooth, right where the camera looks. You want that tooth healthy, clean and the shade you plan to keep."
+      },
+      {
+        type: "h2",
+        text: "Is a tooth gem safe for your teeth?"
+      },
+      {
+        type: "p",
+        text: "It can be, when a dentist places it on a healthy tooth. The gem is bonded to the enamel with a dental adhesive. There's no drilling and no injection, and a dentist can take it off later."
+      },
+      {
+        type: "p",
+        text: "Safe is not the same as risk free. [Cleveland Clinic's 2025 article on tooth gems](https://health.clevelandclinic.org/are-tooth-gems-safe) says the risk of harm is low when a professional applies one. It also lists what can still go wrong: chipping, discolouration, gum inflammation, decay and enamel damage."
+      },
+      {
+        type: "p",
+        text: "Plaque is the part you can do something about. A gem is a small raised object, and plaque likes an edge to hide against. So brush gently around it every day, without scrubbing hard over the gem."
+      },
+      {
+        type: "p",
+        text: "Home kits are a different matter."
+      },
+      {
+        type: "p",
+        text: "The same article advises against them, because the glue or the gem may not be made for use in the mouth. Household glue on a tooth is a poor idea in any week, and a worse one in a wedding week."
+      },
+      {
+        type: "p",
+        text: "The World Health Organization's [2025 oral health fact sheet](https://www.who.int/news-room/fact-sheets/detail/oral-health) names untreated decay in permanent teeth as the most common health condition. It cites the Global Burden of Disease 2021. Early decay often doesn't hurt, so a tooth can feel fine and still need attention before anything is stuck to it."
+      },
+      {
+        type: "p",
+        text: "That is why we look before we bond. You see the tooth on the intraoral camera, so you know what we know."
+      },
+      {
+        type: "h2",
+        text: "Who should skip it, at least for now"
+      },
+      {
+        type: "p",
+        text: "Some mouths aren't ready, and an honest check should say so. Hold off, or ask first, if any of these sounds like you:"
+      },
+      {
+        type: "ul",
+        items: [
+          "The tooth you have in mind has decay or a large filling",
+          "Your gums bleed when you brush, or look puffy",
+          "That tooth has a crown or veneer, since a gem may not bond to it the same way",
+          "You're wearing braces",
+          "You're under about 16, or the front teeth have only recently come through",
+          "You tend to bite threads, pen caps or nails with your front teeth"
+        ]
+      },
+      {
+        type: "p",
+        text: "Many of these are delays, not a permanent no. A filling or a gum clean can come first, and the gem can follow."
+      },
+      {
+        type: "p",
+        text: "You also don't need a gem to have a photo-ready smile. If what bothers you is colour, a chip or the shape of a tooth, a sparkle may draw the eye straight to it. Our guide to [whitening, bonding and veneers](/blog/cosmetic-dentist-vashi-whitening-bonding-veneers/) is the better place to start."
+      },
+      {
+        type: "h2",
+        text: "Whitening before the tooth gem, and the rest of the order"
+      },
+      {
+        type: "p",
+        text: "Plan backwards from the first function, not the wedding day. Mehendi, haldi and the sangeet all get photographed too."
+      },
+      {
+        type: "p",
+        text: "The check comes first, while there is still room in the diary to fix something. A small filling is easy to arrange early and awkward to squeeze between outfit fittings."
+      },
+      {
+        type: "p",
+        text: "Next comes cleaning, and whitening if you want it. Whiten before the gem, because the gel can't reach the enamel under it. Take the gem off months later and you could find a small patch in a different shade."
+      },
+      {
+        type: "p",
+        text: "Whitening needs its own breathing space. We ask you to avoid staining food and drink, including coffee, red wine and turmeric, for 48 hours afterwards. So keep it well clear of haldi week's turmeric-heavy meals."
+      },
+      {
+        type: "p",
+        text: "Sensitivity to hot or cold after whitening usually fades within a few days. Leave room for that too."
+      },
+      {
+        type: "p",
+        text: "The gem goes on last. The visit usually takes under 30 minutes. We clean and prepare the surface, bond the gem, set it with a curing light and smooth any extra adhesive."
+      },
+      {
+        type: "p",
+        text: "Afterwards, wait about an hour before eating or drinking. Keep hard or sticky food off that tooth for 24 hours, so put the gem visit at least a full day before the first function."
+      },
+      {
+        type: "p",
+        text: "The chikki can wait."
+      },
+      {
+        type: "p",
+        text: "Tell us the dates when you book. We can then say whether everything fits, or whether it's wiser to skip whitening and place only the gem. Our [tooth jewellery page](/services/tooth-jewellery-vashi-navi-mumbai/) shows how the appointment works, and the [smile makeover page](/services/smile-makeover-vashi-navi-mumbai/) covers whitening."
+      },
+      {
+        type: "h2",
+        text: "If the gem comes loose during the celebrations"
+      },
+      {
+        type: "p",
+        text: "Don't glue it back."
+      },
+      {
+        type: "p",
+        text: "If it's loose but still attached, leave it alone and avoid biting with that tooth. Don't test it with your tongue or a fingernail every few minutes, tempting as that is."
+      },
+      {
+        type: "p",
+        text: "If it has come off, keep the gem somewhere safe and contact us. It can often be bonded again. If you swallowed it, Cleveland Clinic notes that the gem is small, so there's probably not much of an impact."
+      },
+      {
+        type: "p",
+        text: "Coughing, trouble breathing or a feeling that something went down the wrong way is different. Get medical help at once."
+      },
+      {
+        type: "p",
+        text: "See us soon if the tooth feels sharp or rough, hurts, or the gum beside it turns red and swollen. A missing gem on a comfortable tooth is not an emergency, and it can wait until the functions are over."
+      },
+      {
+        type: "p",
+        text: "When you're ready to have the gem removed, let a dentist do it. Picking it off can damage the surface. We remove the gem and adhesive, then polish the tooth."
+      },
+      {
+        type: "p",
+        text: "Biolume Dental Care is at Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703. We're open Monday to Saturday, 10 AM to 8 PM, and Sundays by appointment. Book through our [contact page](/contact/) and mention your first function date."
+      },
+      {
+        type: "p",
+        text: "Dr. Dishani Chordia will check the tooth and tell you plainly whether a gem is a good fit."
+      }
+    ],
+    faqs: [
+      {
+        q: "How long does a tooth gem last?",
+        a: "Anywhere from a few months to a couple of years. Your bite, your food and how you brush around it all make a difference."
+      },
+      {
+        q: "Do I have to remove the gem after the wedding?",
+        a: "No. You can keep it while it's comfortable and the area stays clean. Have it looked at during your regular check-ups."
+      },
+      {
+        q: "Can I get a tooth gem on a veneer or crown?",
+        a: "Ask first. Bonding to porcelain or ceramic is different from bonding to enamel, so we may suggest a neighbouring natural tooth instead."
+      },
+      {
+        q: "Which tooth is usually chosen for a gem?",
+        a: "Often an upper front tooth or a canine. Smile naturally at your check, so the position suits how much of your teeth actually shows."
+      },
+      {
+        q: "What does a tooth gem cost in Vashi?",
+        a: "It depends on the gem you choose and whether the tooth needs anything first. The exact cost varies from patient to patient, and Dr. Chordia confirms it after the consultation."
+      }
+    ]
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

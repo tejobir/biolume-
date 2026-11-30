@@ -1,6 +1,6 @@
 # biolumedental.md
 ## Brightspan SEO Client Config File
-**Last Updated:** 19 November 2026
+**Last Updated:** 30 November 2026
 **Managed by:** Tejobir Bishnoi, Brightspan
 **Status:** Live at https://www.biolumedentalcare.com/ (checked 27 Sep 2026: HTTP 200 on www, served by Vercel, and the apex domain 308-redirects to www). GSC-verified via the metadata tag in `app/layout.tsx`. Onboarded 27 Sep 2026. Blog engine built and first blog post published 27 Sep 2026.
 
@@ -56,8 +56,8 @@ Single source of truth in the repo: `lib/doctor.ts`. Every phone number, address
 | 7 | Laser Dentistry | `/services/laser-dentistry-vashi-navi-mumbai/` |
 | 8 | Orthodontics (braces & aligners) | `/services/orthodontics-braces-aligners-vashi-navi-mumbai/` |
 | 9 | Smile Makeover (whitening, veneers, bonding, gum contouring) | `/services/smile-makeover-vashi-navi-mumbai/` |
-| 10 | Children's Dentistry | `/services/childrens-dentistry-vashi-navi-mumbai/` ⚠️ in PR #1, not on `main` yet |
-| 11 | Tooth Jewellery | `/services/tooth-jewellery-vashi-navi-mumbai/` ⚠️ in PR #1, not on `main` yet |
+| 10 | Children's Dentistry | `/services/childrens-dentistry-vashi-navi-mumbai/` |
+| 11 | Tooth Jewellery | `/services/tooth-jewellery-vashi-navi-mumbai/` |
 | 12 | TMJ / TMD Management | none |
 | 13 | Emergency Dentistry | none |
 
@@ -182,7 +182,7 @@ Never emit `aggregateRating` or `Review` JSON-LD, whatever the GBP rating turns 
 **Internal Pages for Linking** *(all with trailing slash)*:
 - `/`: homepage
 - `/services/`: services index
-- `/services/[slug]/`: 6 service pages live on `main` (implants, laser, smile makeover, orthodontics, root canal, preventive), plus children's dentistry and tooth jewellery once PR #1 merges
+- `/services/[slug]/`: 6 service pages live on `main` (implants, laser, smile makeover, orthodontics, root canal, preventive), plus children's dentistry and tooth jewellery
 - `/contact/`: address, hours, map, booking form
 - `/dr-dishani-jain/`: digital visiting card (the route name is legacy; see section 1)
 - `/blog/`: blog index. Posts live at `/blog/[slug]/`
@@ -210,6 +210,7 @@ The blog engine and schema guard were built on 27 Sep 2026 (see section 11). Eve
 | 8 | Mouth ulcers: when to wait and when to get one checked, and what laser can do (single-procedure laser topic) | mouth ulcer treatment Vashi | Decision guide. Partial overlap with the laser page (one ulcer bullet, one detail line, a short FAQ mention), de-cannibalised by the when-to-wait-or-get-checked angle and a symptom slug | `/services/laser-dentistry-vashi-navi-mumbai/` | ✅ Published 10 Nov 2026: `/blog/mouth-ulcer-treatment-vashi/` |
 
 | 9 | Jaw clicking or aching: when TMJ pain needs a dentist and when it doesn't (new topic, TMJ / TMD Management is a listed service with no page) | tmj jaw pain treatment vashi | Decision guide. Partial overlap with the laser page (one "TMJ therapy" bullet), de-cannibalised by the when-to-get-checked angle and a symptom slug | `/services/laser-dentistry-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 19 Nov 2026: `/blog/tmj-jaw-pain-treatment-vashi/` |
+| 10 | Tooth gem before a wedding: what to do first (tooth jewellery) | tooth gem before wedding vashi | Planning guide. High overlap with the tooth jewellery page, de-cannibalised by the pre-event angle | `/services/tooth-jewellery-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 30 Nov 2026: `/blog/tooth-gem-before-wedding-vashi/` |
 
 No publishing cadence has been agreed yet. Pick the next topic when asked rather than assuming a fixed interval.
 
@@ -267,9 +268,25 @@ No publishing cadence has been agreed yet. Pick the next topic when asked rather
 > Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703
 > Mon to Sat, 10 AM to 8 PM. Sundays by appointment. 😊
 
+| 30 Nov 2026 | Tooth gem before a wedding | Seasonal | `public/clinic/reception.webp` (pick any real clinic photo) | Learn more, button to `/blog/tooth-gem-before-wedding-vashi/` | **Drafted, not posted.** GBP link and manager access unconfirmed |
+
+**Draft #4 text** *(no phone, no URL in text, one emoji; seasonal, post before #1 to #3)*:
+
+> Wedding coming up and thinking about a tooth gem?
+>
+> Get the tooth checked first. A gem shouldn't go over decay, and it's easier to sort that out before the week gets busy. If you also want whitening, do it before the gem, because the gel can't reach the enamel underneath.
+>
+> The gem is bonded to the surface with no drilling, and a dentist can take it off later. Skip the home glue kits.
+>
+> Dr. Dishani Chordia will look at your tooth and tell you if it's a good fit. ✨
+>
+> Biolume Dental Care
+> Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703
+> Mon to Sat, 10 AM to 8 PM. Sundays by appointment.
+
 Posts #1, #2 and #3 are all unposted. Post them 10 to 15 days apart (2 per month): #1 first, then #2, then #3 in the following month. Do not post two on the same day.
 
-Real clinic photos exist in `public/clinic/` (reception, treatment rooms, lounge, OPG, digital equipment). Once PR #1 merges they are the GBP photo pool. Never use stock photos on GBP.
+Real clinic photos exist in `public/clinic/` (reception, treatment rooms, lounge, OPG, digital equipment). They are the GBP photo pool. Never use stock photos on GBP.
 
 ---
 

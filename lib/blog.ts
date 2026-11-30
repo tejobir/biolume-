@@ -40,6 +40,8 @@ export interface BlogPost {
   isoDate: string;
   /** "Month DD, YYYY" */
   dateDisplay: string;
+  /** "Month DD, YYYY". Shown as "Last reviewed" under the author line when set. */
+  reviewedDisplay?: string;
   heroImage: BlogHeroImage;
   content: BlogContentBlock[];
   /** Minimum 5. Also emitted as FAQPage JSON-LD. */

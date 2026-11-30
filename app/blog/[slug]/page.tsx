@@ -169,6 +169,7 @@ export default function BlogPostPage({ params }: Props) {
           </h1>
           <p className="mt-5 text-[13px] tracking-wide text-plum/60">
             By {doctor.fullName}, {doctor.suffix} · <time dateTime={post.isoDate}>{post.dateDisplay}</time>
+            {post.reviewedDisplay && <> · Last reviewed: {post.reviewedDisplay}</>}
           </p>
         </header>
 

@@ -1652,6 +1652,232 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    slug: "crown-lengthening-recovery-vashi",
+    title: "Crown Lengthening Recovery in Vashi, and When Your New Crown Can Go On",
+    excerpt: "What the first few weeks feel like, why the gum needs months to settle, and why front teeth often wait longer than back teeth for the final crown.",
+    metaTitle: "Crown Lengthening Recovery in Vashi | Biolume Dental",
+    metaDescription: "Crown lengthening recovery in Vashi: what heals when, and why your new crown has to wait. From Biolume Dental Care, Sector 19D. Book a gum check today.",
+    isoDate: "2026-12-14",
+    dateDisplay: "December 14, 2026",
+    reviewedDisplay: "December 14, 2026",
+    heroImage: {
+      src: "/images/blog/crown-lengthening-recovery-vashi-hero.jpg",
+      alt: "Crown lengthening Vashi: dentist showing a smiling patient a tooth model before gum surgery",
+      photographer: "Anna Shvets",
+      photographerUrl: "https://www.pexels.com/@shvetsa"
+    },
+    content: [
+      {
+        type: "p",
+        text: "\"The tooth has broken below the gum line.\" It's an unwelcome sentence to hear from the dental chair, usually when all you wanted was a crown. At Biolume Dental Care in Sector 19D, Vashi, this is when crown lengthening comes into the conversation."
+      },
+      {
+        type: "p",
+        text: "The short version of crown lengthening recovery: the sore part is mostly days, and the settling part is months."
+      },
+      {
+        type: "h2",
+        text: "Why does a tooth need more length before a crown?"
+      },
+      {
+        type: "p",
+        text: "A crown needs a collar of sound tooth to hold on to. If the break or decay runs under the gum, there's nothing clean to grip, and the edge of the crown ends up buried."
+      },
+      {
+        type: "p",
+        text: "Crown lengthening moves the gum edge down on a lower tooth, or up on an upper one. Sometimes a little bone is reshaped too."
+      },
+      {
+        type: "p",
+        text: "The bone matters more than people expect. Your gum likes to keep a certain height above the bone, a bit like a hem that keeps falling to the same place. A [2026 review in Dentistry Journal](https://pmc.ncbi.nlm.nih.gov/articles/PMC13408112/) notes that leaving at least 3 mm between bone and gum edge keeps regrowth to a minimum."
+      },
+      {
+        type: "p",
+        text: "So a laser isn't automatically the answer. If only soft gum is in the way, a dental laser can often do the job with less bleeding and no stitches, for suitable cases. If bone needs reshaping, that changes the plan, and I'd tell you so before we book anything."
+      },
+      {
+        type: "p",
+        text: "The other reason for this procedure is looks, where healthy teeth seem short under extra gum. That has its own guide: [gummy smile treatment](/blog/gummy-smile-treatment-vashi/)."
+      },
+      {
+        type: "h2",
+        text: "Crown lengthening healing time, stage by stage"
+      },
+      {
+        type: "p",
+        text: "These are typical stages. Yours depends on how many teeth are involved and whether bone was reshaped."
+      },
+      {
+        type: "h3",
+        text: "The day of the procedure"
+      },
+      {
+        type: "p",
+        text: "The area stays numb for a few hours. As that fades, expect tenderness and a little oozing. Take the medicine you've been given as directed, rest, and stick to soft, cool food."
+      },
+      {
+        type: "h3",
+        text: "Days two and three"
+      },
+      {
+        type: "p",
+        text: "Swelling is often at its most noticeable now. A cold pack on the cheek for short spells can help. Curd rice, khichdi that has cooled a bit and soft idli are good company."
+      },
+      {
+        type: "p",
+        text: "The extra-crisp papad is not."
+      },
+      {
+        type: "h3",
+        text: "The first two weeks"
+      },
+      {
+        type: "p",
+        text: "Soreness usually eases day by day. If you have stitches or a gum dressing, they're often removed after a week or two. Brush your other teeth normally, and clean the treated area only the way you've been shown."
+      },
+      {
+        type: "p",
+        text: "Use a mouth rinse if one is prescribed. Don't poke the gum to check on it."
+      },
+      {
+        type: "h3",
+        text: "Weeks three to twelve"
+      },
+      {
+        type: "p",
+        text: "It will feel normal long before it has finished healing."
+      },
+      {
+        type: "p",
+        text: "The tooth may be sensitive to cold for a while, because more of it is now exposed. Keep the temporary filling or crown in place, and call if it loosens."
+      },
+      {
+        type: "p",
+        text: "If you are wondering about pain during the first hour, there is a small Indian figure. In a [2024 randomised trial in the Journal of Clinical and Diagnostic Research](https://jcdr.net/article_abstract.asp?issn=0973-709x&year=2024&volume=18&issue=3&page=ZC25&issn=0973-709x&id=19214), pain was scored one hour after laser crown lengthening. The averages were 0.5 out of 10 with one laser and 1.3 with another."
+      },
+      {
+        type: "p",
+        text: "Read that carefully. It had only 14 patients, it compared two lasers rather than a laser with a scalpel, and it says nothing about surgery that reshapes bone."
+      },
+      {
+        type: "h2",
+        text: "How long should you wait for the crown?"
+      },
+      {
+        type: "p",
+        text: "Longer than you'd like."
+      },
+      {
+        type: "p",
+        text: "The same 2026 review advises at least 3 months before the final crown on back teeth. For front teeth, where looks matter most, it can be up to 6. It reports that most of the tissue repair happens within the first 3 months, with the gum usually stable by 6."
+      },
+      {
+        type: "p",
+        text: "The reason is simple. The gum tends to creep back a little as it heals. Fit the final crown too early and its edge can end up hidden under gum, or a thin line can show later when things shift."
+      },
+      {
+        type: "p",
+        text: "I'd rather wait for the gum to settle than rush the crown. A front tooth especially gets looked at in every photo, and a few extra weeks with a temporary is a fair trade."
+      },
+      {
+        type: "p",
+        text: "In the meantime, you're not left with a bare stump. We'll usually plan a temporary filling or crown so the tooth is covered. Chew on it gently, skip sticky sweets on that side, and floss by sliding the thread out sideways instead of snapping it up."
+      },
+      {
+        type: "p",
+        text: "If you have a wedding or a long trip coming, say so early. It may change when we start."
+      },
+      {
+        type: "h2",
+        text: "Is crown lengthening always the right call?"
+      },
+      {
+        type: "p",
+        text: "No. Some teeth are too far gone to be worth it."
+      },
+      {
+        type: "p",
+        text: "Before we start, I want you to see the X-ray and know the alternative, including taking the tooth out. Here's what I look at first:"
+      },
+      {
+        type: "ul",
+        items: [
+          "How far below the gum the break or decay goes",
+          "How long the root is, and how much bone would still hold it",
+          "Whether the tooth needs a [root canal](/services/root-canal-treatment-vashi-navi-mumbai/) before anything else",
+          "How your gum line will look next to the neighbouring teeth",
+          "Whether your gums are healthy enough to heal well"
+        ]
+      },
+      {
+        type: "p",
+        text: "If removing bone would weaken the tooth or its neighbour, I'd talk you through other options rather than push ahead. Smoking and poorly controlled diabetes can slow healing, so mention both."
+      },
+      {
+        type: "p",
+        text: "And you may not need it at all. If the edge of the break sits above the gum, a filling or crown can often go straight on."
+      },
+      {
+        type: "h2",
+        text: "When to call during recovery"
+      },
+      {
+        type: "p",
+        text: "Some discomfort is expected. It should be heading in one direction, which is down."
+      },
+      {
+        type: "p",
+        text: "Contact us the same day if bleeding doesn't settle with gentle pressure. Do the same if swelling grows after day three, or pain gets worse. Fever, pus or a bad taste that won't go also need a look."
+      },
+      {
+        type: "p",
+        text: "Trouble breathing or swallowing, or swelling spreading towards the eye or neck, means going to a hospital emergency department straight away."
+      },
+      {
+        type: "p",
+        text: "You don't need to come in just because the tooth looks longer than before. That was the point."
+      },
+      {
+        type: "p",
+        text: "Our [laser dentistry page](/services/laser-dentistry-vashi-navi-mumbai/) covers where a laser helps with gum work. If the tooth is part of a bigger cosmetic plan, start with the [smile makeover page](/services/smile-makeover-vashi-navi-mumbai/)."
+      },
+      {
+        type: "p",
+        text: "Biolume Dental Care is at Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703. We're open Monday to Saturday, 10 AM to 8 PM, and Sundays by appointment. Book a gum check through our [contact page](/contact/)."
+      },
+      {
+        type: "p",
+        text: "Dr. Dishani Chordia will look at the tooth, explain the timeline and tell you plainly whether it's worth saving this way."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is crown lengthening painful?",
+        a: "You'll have local anaesthetic, so you should feel pressure rather than sharp pain during the procedure. Soreness afterwards is common and usually manageable with the medicine your dentist advises."
+      },
+      {
+        q: "Is laser crown lengthening available in Navi Mumbai?",
+        a: "Yes, Biolume in Vashi offers it for suitable cases. Whether a laser is enough depends on whether bone needs reshaping, which an examination and X-ray will show."
+      },
+      {
+        q: "What can I eat after crown lengthening?",
+        a: "Stick to soft food such as dal rice, curd, idli and mashed vegetables for the first few days. Avoid very hot, spicy or crunchy food until the area is comfortable."
+      },
+      {
+        q: "Can the gum grow back after crown lengthening?",
+        a: "A little, yes. How much varies with your gum type and how much room was made above the bone, which is why your dentist rechecks the gum line before the final crown."
+      },
+      {
+        q: "Can I go to work the next day?",
+        a: "Many people with a desk job can. If your work involves heavy lifting or a lot of talking, ask about taking a day or two."
+      },
+      {
+        q: "What does crown lengthening cost in Vashi?",
+        a: "It depends on the number of teeth and whether bone work is needed. The exact cost varies from patient to patient, and Dr. Chordia confirms it after the consultation."
+      }
+    ]
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

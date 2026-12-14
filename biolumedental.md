@@ -211,6 +211,7 @@ The blog engine and schema guard were built on 27 Sep 2026 (see section 11). Eve
 
 | 9 | Jaw clicking or aching: when TMJ pain needs a dentist and when it doesn't (new topic, TMJ / TMD Management is a listed service with no page) | tmj jaw pain treatment vashi | Decision guide. Partial overlap with the laser page (one "TMJ therapy" bullet), de-cannibalised by the when-to-get-checked angle and a symptom slug | `/services/laser-dentistry-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 19 Nov 2026: `/blog/tmj-jaw-pain-treatment-vashi/` |
 | 10 | Tooth gem before a wedding: what to do first (tooth jewellery) | tooth gem before wedding vashi | Planning guide. High overlap with the tooth jewellery page, de-cannibalised by the pre-event angle | `/services/tooth-jewellery-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 30 Nov 2026: `/blog/tooth-gem-before-wedding-vashi/` |
+| 11 | Crown lengthening recovery and when the new crown can go on | crown lengthening recovery vashi | Recovery guide. Partial overlap with the laser and smile makeover pages, de-cannibalised by the recovery angle | `/services/laser-dentistry-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 14 Dec 2026: `/blog/crown-lengthening-recovery-vashi/` |
 
 No publishing cadence has been agreed yet. Pick the next topic when asked rather than assuming a fixed interval.
 
@@ -279,6 +280,20 @@ No publishing cadence has been agreed yet. Pick the next topic when asked rather
 > The gem is bonded to the surface with no drilling, and a dentist can take it off later. Skip the home glue kits.
 >
 > Dr. Dishani Chordia will look at your tooth and tell you if it's a good fit. ✨
+>
+> Biolume Dental Care
+> Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703
+> Mon to Sat, 10 AM to 8 PM. Sundays by appointment.
+
+| 14 Dec 2026 | Crown lengthening and the wait for the crown | Service education | `public/clinic/opg-xray.webp` | Learn more, button to `/blog/crown-lengthening-recovery-vashi/` | **Drafted, not posted.** GBP link and manager access unconfirmed |
+
+**Draft #5 text** *(no phone, no URL in text, one emoji)*:
+
+> Told your tooth has broken below the gum line?
+>
+> Crown lengthening moves the gum, and sometimes a little bone, so there's enough tooth to hold a crown. The part people don't expect is the wait. The gum needs to settle before the final crown goes on, often three months or more.
+>
+> Dr. Dishani Chordia will look at the tooth, explain your options and the timeline, and nothing starts until you agree. 🦷
 >
 > Biolume Dental Care
 > Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703

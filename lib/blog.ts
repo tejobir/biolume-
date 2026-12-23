@@ -1878,6 +1878,170 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    slug: "loose-dentures-vashi",
+    title: "Loose Dentures in Vashi? How to Tell If You Need a Reline, a New Set or Implants",
+    excerpt: "Why a denture that once fitted starts to move, and how to decide between relining it, replacing it or anchoring it on implants.",
+    metaTitle: "Loose Dentures in Vashi: Reline or Replace? | Biolume Dental",
+    metaDescription: "Loose dentures in Vashi: when a reline is enough, when you need a new set, and when implants make sense. Book a denture check at Biolume, Sector 19D.",
+    isoDate: "2026-12-23",
+    dateDisplay: "December 23, 2026",
+    reviewedDisplay: "December 23, 2026",
+    heroImage: {
+      src: "/images/blog/loose-dentures-vashi-hero.jpg",
+      alt: "Loose dentures Vashi: dentist showing a patient her denture",
+      photographer: "Gustavo Fring",
+      photographerUrl: "https://www.pexels.com/@gustavo-fring"
+    },
+    content: [
+      {
+        type: "p",
+        text: "Your denture slipped while you were halfway through a roti, or it clicked when you laughed. That's usually the point where people stop and wonder whether it's time for a new one."
+      },
+      {
+        type: "p",
+        text: "A loose denture has three common fixes: adjust or reline what you have, replace it, or anchor it on implants. Which one fits depends on the denture, your gums and how much it bothers you. At Biolume Dental Care in Sector 19D, Vashi, that's what Dr. Dishani Chordia works out with you at a check."
+      },
+      {
+        type: "h2",
+        text: "Why does a denture that fitted well start to move?"
+      },
+      {
+        type: "p",
+        text: "Mostly because your mouth changes and the denture doesn't."
+      },
+      {
+        type: "p",
+        text: "A denture sits on your gums, and the gum and bone underneath slowly shrink once the teeth are gone. The plastic stays the same shape, so a gap opens up and the denture starts to rock. The lower one moves first, because it has less to hold on to and your tongue pushes against it."
+      },
+      {
+        type: "p",
+        text: "You're far from the only one. The [WHO oral health fact sheet, updated on 17 March 2025](https://www.who.int/news-room/fact-sheets/detail/oral-health), estimates that almost 7% of people aged 20 or older have lost all their natural teeth. Among people aged 60 or older, the figure is 23%."
+      },
+      {
+        type: "p",
+        text: "That's a global estimate, not a Vashi one. It does tell me that wearing a full denture is ordinary, and that a loose one is a common problem rather than something you did wrong."
+      },
+      {
+        type: "p",
+        text: "The denture itself can wear too. Teeth flatten with years of chewing, and a crack or a repaired break changes the fit. Weight loss or illness can change your gums quickly, so a denture that was fine last year may not be now."
+      },
+      {
+        type: "h2",
+        text: "Reline, new set or implants: which one fits you?"
+      },
+      {
+        type: "p",
+        text: "Here's how I think about it, starting with the cheapest and simplest option."
+      },
+      {
+        type: "ul",
+        items: [
+          "Adjust or reline: the denture is in good shape, the teeth aren't badly worn and the only problem is a looser fit or a sore spot. A reline refits the underside to your gums as they are now.",
+          "Replace the denture: the teeth are worn flat, the base has cracked or been mended more than once, or the bite no longer meets properly. Relining a worn-out denture only puts a new lining on an old problem.",
+          "Implant-supported denture: you've had the denture adjusted or relined and the lower one still lifts when you talk or chew. Implants give it something solid to clip on to."
+        ]
+      },
+      {
+        type: "p",
+        text: "I'd always try the simple option first, if the denture deserves it. Relining a sound denture is a small job. Moving straight to implants because a denture feels loose, without checking whether a reline would do, isn't a plan I'd put to you."
+      },
+      {
+        type: "p",
+        text: "Implants are different when the lower denture is the trouble."
+      },
+      {
+        type: "p",
+        text: "A [2026 meta-analysis in the International Dental Journal](https://pmc.ncbi.nlm.nih.gov/articles/PMC13475214/) pooled 21 randomised trials with 1,452 toothless adults. Across the trials, their average ages ranged from 65 to 75. Implant-supported dentures came out ahead of conventional ones on patient-reported and functional measures, especially those related to chewing and oral function."
+      },
+      {
+        type: "p",
+        text: "The authors are open about the limits. The trials differed a lot from one another, and the review did not grade how certain the overall evidence is. So I read it as a strong hint, not a promise that implants will suit every mouth."
+      },
+      {
+        type: "p",
+        text: "In my view the lower denture is where implants earn their cost. An upper denture is held by suction against the roof of your mouth and often stays put. The lower has no such help."
+      },
+      {
+        type: "p",
+        text: "Implants need enough bone, and some mouths need gum treatment or a graft first. That's why we start with a scan and an examination, as described in our guide to [implant planning with a 3D scan](/blog/implant-planning-3d-scan-vashi/). Our [dental implants page](/services/dental-implants-vashi-navi-mumbai/) covers the treatment itself."
+      },
+      {
+        type: "p",
+        text: "Not every loose denture needs any of this. If it only moves a little, and you've learned to live with it, you can leave it alone. I'd only want to see it sooner if it's causing sores, or you're avoiding foods you used to enjoy."
+      },
+      {
+        type: "h2",
+        text: "Is denture adhesive a fix?"
+      },
+      {
+        type: "p",
+        text: "A little adhesive for a special dinner is fine. It's a plaster, though, not a repair."
+      },
+      {
+        type: "p",
+        text: "If you need a thick layer every day just to keep the denture in, I'd take that as a sign the fit has changed. Adhesive can also hide a rocking denture that is rubbing a sore patch into your gum."
+      },
+      {
+        type: "p",
+        text: "Soak it, clean it and leave it out at night, as you were shown when you got it. Skip the home fixes with superglue or a file. A denture that has been filed down at home is usually harder to refit than one that has been left alone."
+      },
+      {
+        type: "h2",
+        text: "When to come in, and when to wait"
+      },
+      {
+        type: "p",
+        text: "Come in soon if a sore spot hasn't settled after a couple of weeks. A patch under a denture that stays raw, white or ulcerated is worth showing someone, and our guide to [mouth ulcers](/blog/mouth-ulcer-treatment-vashi/) explains why."
+      },
+      {
+        type: "p",
+        text: "Also book a check if the denture has cracked, if it clicks or slides when you speak, or if you're skipping foods because of it. Don't wait until the denture is falling out in public."
+      },
+      {
+        type: "p",
+        text: "You don't need to rush if the fit is only slightly off and nothing hurts. A yearly check is a sensible habit even then, because gums keep changing quietly."
+      },
+      {
+        type: "p",
+        text: "Bring the denture you wear, and any older set you've kept in a drawer. Comparing the two shows how your mouth has changed, and it helps to know which foods give you trouble. Wear the denture to the visit, even if it's loose, so we can see how it moves."
+      },
+      {
+        type: "p",
+        text: "At the visit, Dr. Chordia will look at the denture and your gums, and ask how it behaves when you eat and speak. She'll explain whether a reline, a new set or implants fits you, in plain words, and nothing starts until you agree."
+      },
+      {
+        type: "p",
+        text: "Biolume Dental Care is at Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703. We're open Monday to Saturday, 10 AM to 8 PM, and Sundays by appointment. Book a denture check through our [contact page](/contact/)."
+      }
+    ],
+    faqs: [
+      {
+        q: "Why is my lower denture loose but my upper one fine?",
+        a: "The upper denture has the roof of your mouth to seal against, which holds it by suction. The lower has a smaller base and your tongue moving around it, so it slips more easily."
+      },
+      {
+        q: "Can loose dentures be tightened?",
+        a: "Often, yes. Adjusting or relining the underside can bring a sound denture back to your gums. If the teeth are worn or the base is cracked, a new set is usually a better use of your money."
+      },
+      {
+        q: "How long do dentures last?",
+        a: "There's no fixed number. It depends on how fast your gums change, how the denture is looked after and how much it is used. A check every year tells you whether yours still fits."
+      },
+      {
+        q: "Is it safe to use denture adhesive every day?",
+        a: "Occasional use is fine. If you rely on it daily to keep the denture in place, that suggests the fit needs a look rather than more adhesive."
+      },
+      {
+        q: "Can I get implants if I already wear dentures?",
+        a: "Often you can, and your existing denture may sometimes be adapted. It depends on the bone under your gums, which a scan and examination will show."
+      },
+      {
+        q: "What does it cost to fix a loose denture in Vashi?",
+        a: "It depends on whether you need an adjustment, a reline, a new denture or implants. The exact cost varies from patient to patient, and Dr. Chordia confirms it after the consultation."
+      }
+    ]
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

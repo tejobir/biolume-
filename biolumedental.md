@@ -1,6 +1,6 @@
 # biolumedental.md
 ## Brightspan SEO Client Config File
-**Last Updated:** 30 November 2026
+**Last Updated:** 23 December 2026
 **Managed by:** Tejobir Bishnoi, Brightspan
 **Status:** Live at https://www.biolumedentalcare.com/ (checked 27 Sep 2026: HTTP 200 on www, served by Vercel, and the apex domain 308-redirects to www). GSC-verified via the metadata tag in `app/layout.tsx`. Onboarded 27 Sep 2026. Blog engine built and first blog post published 27 Sep 2026.
 
@@ -212,6 +212,7 @@ The blog engine and schema guard were built on 27 Sep 2026 (see section 11). Eve
 | 9 | Jaw clicking or aching: when TMJ pain needs a dentist and when it doesn't (new topic, TMJ / TMD Management is a listed service with no page) | tmj jaw pain treatment vashi | Decision guide. Partial overlap with the laser page (one "TMJ therapy" bullet), de-cannibalised by the when-to-get-checked angle and a symptom slug | `/services/laser-dentistry-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 19 Nov 2026: `/blog/tmj-jaw-pain-treatment-vashi/` |
 | 10 | Tooth gem before a wedding: what to do first (tooth jewellery) | tooth gem before wedding vashi | Planning guide. High overlap with the tooth jewellery page, de-cannibalised by the pre-event angle | `/services/tooth-jewellery-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 30 Nov 2026: `/blog/tooth-gem-before-wedding-vashi/` |
 | 11 | Crown lengthening recovery and when the new crown can go on | crown lengthening recovery vashi | Recovery guide. Partial overlap with the laser and smile makeover pages, de-cannibalised by the recovery angle | `/services/laser-dentistry-vashi-navi-mumbai/`, `/services/smile-makeover-vashi-navi-mumbai/` | ✅ Published 14 Dec 2026: `/blog/crown-lengthening-recovery-vashi/` |
+| 12 | Loose dentures: reline, replace or implant-supported (Prosthodontics is a listed service with no page) | loose dentures vashi | Decision guide. Partial overlap with the dental implants page (one "loose denture" bullet), de-cannibalised by the fix-or-replace angle and a symptom slug | `/services/dental-implants-vashi-navi-mumbai/` | ✅ Published 23 Dec 2026: `/blog/loose-dentures-vashi/` |
 
 No publishing cadence has been agreed yet. Pick the next topic when asked rather than assuming a fixed interval.
 
@@ -294,6 +295,20 @@ No publishing cadence has been agreed yet. Pick the next topic when asked rather
 > Crown lengthening moves the gum, and sometimes a little bone, so there's enough tooth to hold a crown. The part people don't expect is the wait. The gum needs to settle before the final crown goes on, often three months or more.
 >
 > Dr. Dishani Chordia will look at the tooth, explain your options and the timeline, and nothing starts until you agree. 🦷
+>
+> Biolume Dental Care
+> Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703
+> Mon to Sat, 10 AM to 8 PM. Sundays by appointment.
+
+| 23 Dec 2026 | A loose denture and what to do about it | Service education | `public/clinic/consultation-room.webp` (pick any real clinic photo) | Learn more, button to `/blog/loose-dentures-vashi/` | **Drafted, not posted.** GBP link and manager access unconfirmed |
+
+**Draft #6 text** *(no phone, no URL in text, one emoji)*:
+
+> Denture slipping when you eat or talk?
+>
+> It's common, because the gum under a denture slowly changes shape and the denture doesn't. Sometimes a reline or adjustment is all it needs. Sometimes the teeth are worn and a new set is the better call. If a lower denture keeps lifting, implants can give it something to hold on to.
+>
+> Dr. Dishani Chordia will look at the denture and your gums, explain which fits, and nothing starts until you agree. 🦷
 >
 > Biolume Dental Care
 > Shop No. 10, 2nd Floor, Aykon, Palm Beach Road, above Zudio/Reliance Digital, Phase 2, Sector 19D, Vashi, Navi Mumbai 400703

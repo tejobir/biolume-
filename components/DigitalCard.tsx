@@ -180,6 +180,13 @@ export function DigitalCard() {
             label="Visit Website"
             variant="outline"
           />
+          <ActionButton
+            href={doctor.instagram}
+            icon={<InstagramIcon />}
+            label="Instagram"
+            variant="outline"
+            external
+          />
         </div>
 
         {/* Details */}
@@ -208,6 +215,13 @@ export function DigitalCard() {
             label="Website"
             value={doctor.websiteDisplay}
             href={doctor.website}
+          />
+          <DetailRow
+            icon={<InstagramIcon size={15} />}
+            label="Instagram"
+            value={doctor.instagramHandle}
+            href={doctor.instagram}
+            external
           />
           <DetailRow
             icon={<MapPin size={15} strokeWidth={1.6} />}
@@ -246,6 +260,27 @@ export function DigitalCard() {
         </p>
       </div>
     </main>
+  );
+}
+
+function InstagramIcon({ size = 16 }: { size?: number }) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
   );
 }
 

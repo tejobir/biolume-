@@ -48,6 +48,9 @@ export const doctor = {
   emailHref: "mailto:drdishani.biolume@gmail.com",
   website: siteUrl,
   websiteDisplay: "biolumedentalcare.com",
+  /** Clinic Instagram — tracking params from the share link dropped. */
+  instagram: "https://www.instagram.com/biolumedentalcare/",
+  instagramHandle: "@biolumedentalcare",
 
   // Address — kept as parts so the vCard ADR field can be built properly
   address: {

@@ -74,6 +74,7 @@ export function buildVCard(photoBase64?: string): string {
     `TEL;TYPE=CELL,VOICE,WORK:${doctor.phoneVcard}`,
     `EMAIL;TYPE=INTERNET,WORK,PREF:${esc(doctor.email)}`,
     `URL:${esc(doctor.website)}`,
+    `X-SOCIALPROFILE;TYPE=instagram:${doctor.instagram}`,
     // ADR is structured: PO box;Extended;Street;Locality;Region;Postal;Country
     `ADR;TYPE=WORK:;;${esc(address.street)};${esc(address.locality)};${esc(address.region)};${esc(address.postalCode)};${esc(address.country)}`,
     `LABEL;TYPE=WORK:${esc(doctor.addressLines.join("\n"))}`,

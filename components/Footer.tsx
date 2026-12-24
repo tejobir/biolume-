@@ -56,7 +56,7 @@ export function Footer() {
                       </svg>
                     ),
                     label: "Instagram",
-                    href: "#",
+                    href: doctor.instagram,
                   },
                 ] as { icon: ReactNode; label: string; href: string }[]
               ).map((s) => (
@@ -154,7 +154,20 @@ export function Footer() {
         </div>
 
         <div className="mt-14 pt-7 border-t border-plum/12 flex flex-wrap items-center justify-between gap-4 text-[12px] text-plum/60">
-          <div>© {new Date().getFullYear()} Biolume Dental Care. All rights reserved.</div>
+          <div>
+            © {new Date().getFullYear()} Biolume Dental Care · Navi Mumbai. All rights reserved.
+            <span className="block mt-1.5">
+              Website design and marketing by{" "}
+              <a
+                href="https://www.brightspan.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2 hover:text-teal transition-colors cursor-pointer"
+              >
+                Brightspan
+              </a>
+            </span>
+          </div>
           <div className="flex items-center gap-5">
             <a href="#" className="hover:text-teal transition-colors cursor-pointer">
               Privacy

@@ -97,6 +97,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/smile-check/"
+                  className="text-[14px] text-plum/80 hover:text-teal transition-colors"
+                >
+                  Smile Check
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/blog/"
                   className="text-[14px] text-plum/80 hover:text-teal transition-colors"
                 >

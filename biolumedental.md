@@ -1,6 +1,6 @@
 # biolumedental.md
 ## Brightspan SEO Client Config File
-**Last Updated:** 30 December 2026
+**Last Updated:** 1 January 2027
 **Managed by:** Tejobir Bishnoi, Brightspan
 **Status:** Live at https://www.biolumedentalcare.com/ (checked 27 Sep 2026: HTTP 200 on www, served by Vercel, and the apex domain 308-redirects to www). GSC-verified via the metadata tag in `app/layout.tsx`. Onboarded 27 Sep 2026. Blog engine built and first blog post published 27 Sep 2026.
 
@@ -184,6 +184,7 @@ Never emit `aggregateRating` or `Review` JSON-LD, whatever the GBP rating turns 
 - `/services/`: services index
 - `/services/[slug]/`: 6 service pages live on `main` (implants, laser, smile makeover, orthodontics, root canal, preventive), plus children's dentistry and tooth jewellery
 - `/contact/`: address, hours, map, booking form
+- `/smile-check/`: interactive "what could it be, how soon" check (linked from the homepage and footer)
 - `/dr-dishani-jain/`: digital visiting card (the route name is legacy; see section 1)
 - `/blog/`: blog index. Posts live at `/blog/[slug]/`
 - `/#contact`: booking anchor (`bookingHref`). There is no third-party booking system yet
@@ -366,6 +367,7 @@ Real clinic photos exist in `public/clinic/` (reception, treatment rooms, lounge
 - **Framework:** Next.js 14 App Router, TypeScript, Tailwind, `trailingSlash: true`. **No `src/` directory.**
 - **NAP / doctor data:** `lib/doctor.ts` (`siteUrl`, `doctor`, `addressOneLine`).
 - **Service pages:** typed objects in `lib/servicePages.ts` (`ServicePage` interface: `slug`, `metaTitle`, `h1`, `faqs`, …), rendered by `app/services/[slug]/page.tsx` via `components/ServicePageContent.tsx`. The sitemap (`app/sitemap.ts`) maps over `servicePages`, so a blog engine must add its own entries there.
+- **Interactive tools (live 1 Jan 2027, operator choosing one for the clinic banner QR):** `/smile-check/` (`components/SmileCheck.tsx`, `components/MouthMap.tsx`, wording and logic in `lib/smileCheck.ts`) and `/smile-light/` (`components/SmileLight.tsx`, `components/DarkMouth.tsx`, wording in `lib/smileLight.ts`). Smile Light is `noindex` and unlinked until chosen. Both end in a pre-filled WhatsApp message; `?from=banner` adds "I scanned the clinic banner". Nothing is stored. **Wording still needs Dr. Chordia's approval.** Never rename or redirect the chosen route once the banner is printed.
 - **Blog:** posts are typed objects appended to `lib/blog.ts` (`BlogPost` interface). The body is a block array (`h2`/`h3`/`p`/`ul`), and `[label](/path/)` inside text becomes a link. FAQs use `{ q, a }`, matching the service pages. `app/blog/[slug]/page.tsx` emits Article + FAQPage + BreadcrumbList JSON-LD. `/blog/` lists the posts, and `app/sitemap.ts` maps over `blogPosts`. Hero images go in `public/images/blog/[slug]-hero.jpg`.
 - **LocalBusiness schema:** `@type: Dentist` is emitted from `app/page.tsx` (homepage). It was moved out of `app/layout.tsx` on 27 Sep 2026. `scripts/check-schema.mjs` runs as `postbuild` and fails the build if `aggregateRating` or `Review` ever appears. ⚠️ `/contact/` and `/dr-dishani-jain/` each define their own Dentist block (no rating). The hub rule says homepage only; left in place pending an operator decision.
 - **Images:** `next.config.mjs` already allows `images.pexels.com`. Real clinic photography lives in `public/clinic/*.webp`. Prefer it over stock wherever a real photo fits.

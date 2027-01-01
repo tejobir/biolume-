@@ -8,6 +8,7 @@ import { Doctor } from "@/components/Doctor";
 import { Studio } from "@/components/Studio";
 import { Marquee } from "@/components/Marquee";
 import { Services } from "@/components/Services";
+import { SmileCheckBand } from "@/components/SmileCheckBand";
 import { Testimonials } from "@/components/Testimonials";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
@@ -62,6 +63,7 @@ export default function Home() {
       <Studio />
       <Marquee />
       <Services />
+      <SmileCheckBand />
       <Testimonials />
       <Contact />
       <Footer />
